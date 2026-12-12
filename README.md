@@ -8,5 +8,6 @@ Previously, qPCR run results were manually copied and pasted into a reference da
 **Notes on Scope**
 This workflow was developed as a practical quality-control step around manual qPCR-to-database updates, focusing on catching common matching errors rather than replacing full laboratory information systems.
 
-**Demo Data & Privacy Note**
-For confidentiality and data protection, real sampling site identifiers and sensitive project details are not shared publicly. Site prefixes in the sample/demo dataset have been anonymized to generic labels (`Site1`–`Site7`) while preserving sample structure and formatting so the workflow can be tested safely.
+**Synthetic Data & Privacy Note**
+All sample identifiers, target labels, and `Ct` values in this repository are **synthetic/simulated data** created solely for demonstration and testing purposes. No real project data or confidential information is included.
+
